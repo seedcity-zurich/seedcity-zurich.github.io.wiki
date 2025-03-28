@@ -1,4 +1,4 @@
-# Sowing Guide
+# Seedling Growing Guide
 
 - **Sowing soil** («Aussaaterde») should be used for cultivation
 - The **containers** in which the seeds are grown should be **6-8 cm deep** so that roots can form well
